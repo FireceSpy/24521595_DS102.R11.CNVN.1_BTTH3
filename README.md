@@ -1,4 +1,4 @@
-# Hồi quy tuyến tính trên bộ dữ liệu thời tiết (Weather Linear Regression)
+# BTTH3 - Hồi quy tuyến tính trên bộ dữ liệu thời tiết (Weather Linear Regression)
 
 Dự án Học máy (Machine Learning) sử dụng dữ liệu thời tiết lịch sử quốc tế để thực hiện **4 bài tập** về mô hình **Hồi quy tuyến tính (Linear Regression)**: tự xây dựng mô hình bằng `NumPy`, chuẩn hóa dữ liệu, phân tích và xử lý đa cộng tuyến, và đối chiếu với thư viện `Scikit-learn`.
 
