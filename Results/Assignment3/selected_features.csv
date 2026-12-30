@@ -1,0 +1,19 @@
+﻿Selected_Feature
+temperature_2m_mean
+relative_humidity_2m_mean
+precipitation_sum
+wind_speed_10m_max
+cloud_cover_mean
+pressure_msl_mean
+shortwave_radiation_sum
+day_of_year_sin
+day_of_year_cos
+city_Hanoi
+city_Ho Chi Minh City
+city_London
+city_Los Angeles
+city_New York
+city_Paris
+city_Seoul
+city_Sydney
+city_Tokyo

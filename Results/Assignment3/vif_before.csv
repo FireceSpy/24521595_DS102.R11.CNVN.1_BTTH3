@@ -1,0 +1,20 @@
+﻿Feature,VIF
+temperature_2m_mean,4.671167506183014
+relative_humidity_2m_mean,2.2475142422110643
+precipitation_sum,1.4442062935021853
+wind_speed_10m_max,1.621797584872125
+cloud_cover_mean,2.171503528177259
+pressure_msl_mean,1.608888791679089
+shortwave_radiation_sum,4.173486196219829
+day_of_year_sin,1.3557410411188695
+day_of_year_cos,2.074893100897924
+city_Hanoi,inf
+city_Ho Chi Minh City,inf
+city_London,inf
+city_Los Angeles,inf
+city_New York,inf
+city_Paris,inf
+city_Seoul,inf
+city_Sydney,inf
+city_Tokyo,inf
+city_Berlin,inf

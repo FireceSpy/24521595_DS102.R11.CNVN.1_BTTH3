@@ -1,0 +1,7 @@
+﻿Dataset,Comparison,Max_Absolute_Difference,Mean_Absolute_Difference,RMSE_Difference
+Train,NumPy Original vs Scikit-learn Original,5.186961971048731e-13,2.2097684412896442e-13,2.5732892281981884e-13
+Train,Scikit-learn Original vs Scikit-learn Preprocessed,0.0,0.0,0.0
+Validation,NumPy Original vs Scikit-learn Original,4.973799150320701e-13,2.188942704197966e-13,2.5588336973986457e-13
+Validation,Scikit-learn Original vs Scikit-learn Preprocessed,0.0,0.0,0.0
+Test,NumPy Original vs Scikit-learn Original,4.760636329592671e-13,2.1707466742001366e-13,2.518699918652131e-13
+Test,Scikit-learn Original vs Scikit-learn Preprocessed,0.0,0.0,0.0

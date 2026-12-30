@@ -1,0 +1,11 @@
+﻿city,country,rows,start_date,end_date,missing_values,requested_latitude,requested_longitude,actual_latitude,actual_longitude,timezone
+Hanoi,Vietnam,1461,2022-01-01,2025-12-31,0,21.0285,105.8542,21.0,105.75,Asia/Bangkok
+Ho Chi Minh City,Vietnam,1461,2022-01-01,2025-12-31,0,10.8231,106.6297,10.75,106.75,Asia/Ho_Chi_Minh
+New York,United States,1461,2022-01-01,2025-12-31,0,40.7128,-74.006,40.75,-74.0,America/New_York
+Los Angeles,United States,1461,2022-01-01,2025-12-31,0,34.0522,-118.2437,34.0,-118.25,America/Los_Angeles
+London,United Kingdom,1461,2022-01-01,2025-12-31,0,51.5072,-0.1276,51.5,-0.25,Europe/London
+Paris,France,1461,2022-01-01,2025-12-31,0,48.8566,2.3522,48.75,2.25,Europe/Paris
+Berlin,Germany,1461,2022-01-01,2025-12-31,0,52.52,13.405,52.5,13.5,Europe/Berlin
+Tokyo,Japan,1461,2022-01-01,2025-12-31,0,35.6762,139.6503,35.75,139.75,Asia/Tokyo
+Seoul,South Korea,1461,2022-01-01,2025-12-31,0,37.5665,126.978,37.5,127.0,Asia/Seoul
+Sydney,Australia,1461,2022-01-01,2025-12-31,0,-33.8688,151.2093,-33.75,151.0,Australia/Sydney

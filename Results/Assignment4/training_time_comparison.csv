@@ -1,0 +1,4 @@
+﻿Model,Training_Time_Seconds
+NumPy Original,0.009691600000223843
+Scikit-learn Original,0.059092100000270875
+Scikit-learn Preprocessed,0.012009100000796025
